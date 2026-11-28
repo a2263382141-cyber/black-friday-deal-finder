@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealSleuth — Black Friday &amp; Cyber Monday Deal Finder</title>
+<meta name="description" content="48 real Black Friday and Cyber Monday deals, each checked by hand at the store, with the sale price, the usual price, the discount and when it was checked. Search and filter by category, store and discount.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <p class="eyebrow">Black Friday · Nov 27 &nbsp;—&nbsp; Cyber Monday · Nov 30, 2026</p>
+    <h1>Deal<span class="accent">Sleuth</span></h1>
+    <p class="tagline">Real Black Friday and Cyber Monday deals, checked by hand at the store — no inflated “was” prices, no guesses. Every card shows the price, the usual price, the discount, and when it was checked.</p>
+    <ul class="stats">
+      <li><b id="stat-deals">–</b> verified deals</li>
+      <li><b id="stat-saved">–</b> total savings if you bought one of each</li>
+      <li><b id="stat-stores">–</b> stores</li>
+      <li><b id="stat-newlows">–</b> new all-time lows</li>
+    </ul>
+  </div>
+</header>
+
+<div class="controls">
+  <div class="controls-inner">
+    <input class="search" id="search" type="search" placeholder="Search deals — try “airpods”, “tv”, “lego”…" aria-label="Search deals">
+    <select id="store-filter" aria-label="Filter by store"></select>
+    <select id="discount-filter" aria-label="Filter by discount"></select>
+    <select id="sort" aria-label="Sort deals"></select>
+    <div class="chips" id="category-chips" role="group" aria-label="Filter by category"></div>
+  </div>
+</div>
+
+<main class="page">
+  <p class="result-line" id="result-line">Loading deals…</p>
+  <div class="grid" id="deal-grid"></div>
+
+  <section class="method" aria-label="How the deals were checked">
+    <h2>How every deal was checked</h2>
+    <p id="checked-note"></p>
+    <p>Each card names the store, links to the product there, and carries a verdict: <b>New low</b> means the lowest price the sources have ever seen for it; <b>Strong deal</b> is a deep cut (roughly 40% off or hundreds of dollars saved); <b>Good deal</b> is a solid Black Friday cut; <b>Routine sale</b> is a small cut on a new product. The note under the verdict says what it rests on.</p>
+    <p>Where a store showed an inflated “was” price, the card uses the real list price instead — the Dyson Airwrap, for example, lists at $649.99, not the $709.99 some listings show. A few links open the store’s search for the product instead of the product page, because the store’s own page blocks automated reads; the product is the top result there.</p>
+    <p class="fine">Prices can change or sell out. Sale windows: Best Buy doorbusters end Nov 28; Walmart and Target Black Friday sales end Nov 29; Amazon Black Friday Week ends Nov 30; Walmart’s Cyber Monday sale runs Nov 30–Dec 2.</p>
+  </section>
+</main>
+
+<footer>DealSleuth — built for shoppers, not for stores. Not affiliated with Amazon, Best Buy, Target or Walmart.</footer>
+</body>
+</html>
